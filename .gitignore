@@ -1,0 +1,14 @@
+# Dependencias de Node (Frontend)
+frontreact/node_modules/
+frontreact/build/
+
+# Caché de Python (Backend)
+backflask/__pycache__/
+*.pyc
+*.pyo
+
+# Volumen de Base de Datos Docker (CRÍTICO)
+redis_data/
+
+# Variables de entorno / Secretos
+.env
